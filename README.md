@@ -13,5 +13,5 @@ I turn raw data into clear decisions using **SQL, Python, Power BI, and Excel**.
 - [**data-portfolio**](https://github.com/<your-username>/data-portfolio) - End-to-end SQL, Python, and Power BI analytics projects (in progress)
 
 #### Connect
-- [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+- [LinkedIn](https://www.linkedin.com/in/aao919/)
 - Email: aolasupo0@gmail.com
